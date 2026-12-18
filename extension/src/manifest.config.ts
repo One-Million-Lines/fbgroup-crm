@@ -3,7 +3,7 @@ import { defineManifest } from '@crxjs/vite-plugin';
 export default defineManifest({
   manifest_version: 3,
   name: 'Facebook Group CRM',
-  version: '0.1.0',
+  version: '0.1.2',
   description: 'Lightweight CRM for Facebook group admins. Reads what is visible in facebook.com/groups/*.',
   permissions: ['storage', 'activeTab', 'scripting', 'sidePanel', 'tabs'],
   host_permissions: [
