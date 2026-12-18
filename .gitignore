@@ -9,3 +9,6 @@ extension/dist
 .DS_Store
 *.log
 prompt.txt
+
+# TypeScript build cache
+*.tsbuildinfo

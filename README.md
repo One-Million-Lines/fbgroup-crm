@@ -66,11 +66,12 @@ git clone <repo-url>
 cd fbgroup-crm
 ```
 
-Backend:
+Backend (Node.js 22, for the native SQLite dependency):
 
 ```bash
 cd backend
-npm install
+nvm use
+npm ci --include=dev
 cp .env.example .env
 npm run db:migrate
 npm run dev
@@ -80,7 +81,7 @@ Extension:
 
 ```bash
 cd extension
-npm install
+npm ci --include=dev
 npm run build
 ```
 
